@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+clients.db
+clients.db-shm
+clients.db-wal
